@@ -1,0 +1,7 @@
+const ott = db.getSiblingDB("bdma_a2_075004")
+if (ott.getCollectionNames().includes("films")) throw Error("Use queries.js for an existing import")
+const rows = JSON.parse(require("fs").readFileSync("films.json","utf8"))
+rows.forEach(r => r.week = new Date(r.week))
+ott.createCollection("films")
+ott.films.insertMany(rows)
+print(ott.films.countDocuments({}))

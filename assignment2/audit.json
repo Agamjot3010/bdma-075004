@@ -1,0 +1,13 @@
+{
+  "sourceRows": 2560,
+  "inScope": 260,
+  "excludedByScope": 2300,
+  "completeCharts": 26,
+  "duplicateKeys": 0,
+  "missingRequiredValues": 0,
+  "invalidRanks": 0,
+  "nonPositiveHours": 0,
+  "seasonNA": 260,
+  "retained": 260,
+  "finalWeekExcludedOnlyFromReturn": 20
+}

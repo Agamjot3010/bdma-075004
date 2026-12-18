@@ -1,0 +1,60 @@
+{
+  "P1": [
+    {
+      "_id": "Films (English)",
+      "slots": 130,
+      "hours": 2548320000
+    },
+    {
+      "_id": "Films (Non-English)",
+      "slots": 130,
+      "hours": 723680000
+    }
+  ],
+  "P2": [
+    {
+      "_id": "1-5",
+      "eligible": 120,
+      "returned": 97
+    },
+    {
+      "_id": "6-10",
+      "eligible": 120,
+      "returned": 33
+    }
+  ],
+  "split": [
+    {
+      "_id": {
+        "category": "Films (English)",
+        "band": "1-5"
+      },
+      "eligible": 60,
+      "returned": 50
+    },
+    {
+      "_id": {
+        "category": "Films (English)",
+        "band": "6-10"
+      },
+      "eligible": 60,
+      "returned": 15
+    },
+    {
+      "_id": {
+        "category": "Films (Non-English)",
+        "band": "1-5"
+      },
+      "eligible": 60,
+      "returned": 47
+    },
+    {
+      "_id": {
+        "category": "Films (Non-English)",
+        "band": "6-10"
+      },
+      "eligible": 60,
+      "returned": 18
+    }
+  ]
+}
