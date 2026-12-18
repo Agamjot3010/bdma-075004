@@ -1,0 +1,152 @@
+{
+  "raw": 603,
+  "retained": 596,
+  "before": {
+    "duplicate": 3,
+    "missing": 1,
+    "reference": 1,
+    "date": 1,
+    "range": 1,
+    "category": 6,
+    "type": 4,
+    "total": 3
+  },
+  "after": {
+    "duplicate": 0,
+    "missing": 0,
+    "reference": 0,
+    "date": 0,
+    "range": 0,
+    "category": 0,
+    "type": 0,
+    "total": 0
+  },
+  "columns": [
+    "row",
+    "order",
+    "check",
+    "action"
+  ],
+  "changes": [
+    [
+      1,
+      "O0001",
+      "category",
+      "trim and standardise case"
+    ],
+    [
+      2,
+      "O0002",
+      "category",
+      "trim and standardise case"
+    ],
+    [
+      3,
+      "O0003",
+      "category",
+      "trim and standardise case"
+    ],
+    [
+      4,
+      "O0004",
+      "category",
+      "trim and standardise case"
+    ],
+    [
+      5,
+      "O0005",
+      "category",
+      "trim and standardise case"
+    ],
+    [
+      6,
+      "O0006",
+      "category",
+      "trim and standardise case"
+    ],
+    [
+      7,
+      "O0007",
+      "type",
+      "convert digit string to integer"
+    ],
+    [
+      8,
+      "O0008",
+      "type",
+      "convert digit string to integer"
+    ],
+    [
+      9,
+      "O0009",
+      "type",
+      "convert digit string to integer"
+    ],
+    [
+      10,
+      "O0010",
+      "type",
+      "convert digit string to integer"
+    ],
+    [
+      11,
+      "O0011",
+      "total",
+      "recompute from checked line items"
+    ],
+    [
+      12,
+      "O0012",
+      "total",
+      "recompute from checked line items"
+    ],
+    [
+      13,
+      "O0013",
+      "total",
+      "recompute from checked line items"
+    ],
+    [
+      14,
+      "O0014",
+      "missing",
+      "exclude incomplete order"
+    ],
+    [
+      15,
+      "O0015",
+      "reference",
+      "exclude unmatched key"
+    ],
+    [
+      16,
+      "O0016",
+      "date",
+      "exclude invalid timestamp"
+    ],
+    [
+      17,
+      "O0017",
+      "range",
+      "exclude unreliable basket"
+    ],
+    [
+      601,
+      "O0021",
+      "duplicate",
+      "skip exact copy"
+    ],
+    [
+      602,
+      "O0022",
+      "duplicate",
+      "skip exact copy"
+    ],
+    [
+      603,
+      "O0023",
+      "duplicate",
+      "skip exact copy"
+    ]
+  ]
+}

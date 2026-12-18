@@ -1,0 +1,35 @@
+{
+  "stores": {
+    "_id": "S1",
+    "area": "Saket"
+  },
+  "customers": {
+    "_id": "C001",
+    "tier": "Basic"
+  },
+  "products": {
+    "_id": "P01",
+    "name": "Milk 500 ml",
+    "price": 32
+  },
+  "orders": {
+    "_id": "O0001",
+    "placed": "2026-12-13T14:03:00+05:30",
+    "storeId": "S1",
+    "customerId": "C049",
+    "items": [
+      {
+        "productId": "P09",
+        "qty": 2,
+        "unitPrice": 60
+      },
+      {
+        "productId": "P07",
+        "qty": 3,
+        "unitPrice": 135
+      }
+    ],
+    "status": "Cancelled",
+    "amount": 525
+  }
+}

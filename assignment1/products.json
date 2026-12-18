@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "P01",
+    "name": "Milk 500 ml",
+    "price": 32
+  },
+  {
+    "_id": "P02",
+    "name": "Curd 400 g",
+    "price": 45
+  },
+  {
+    "_id": "P03",
+    "name": "Bread 400 g",
+    "price": 50
+  },
+  {
+    "_id": "P04",
+    "name": "Eggs pack of 6",
+    "price": 72
+  },
+  {
+    "_id": "P05",
+    "name": "Atta 5 kg",
+    "price": 245
+  },
+  {
+    "_id": "P06",
+    "name": "Rice 1 kg",
+    "price": 94
+  },
+  {
+    "_id": "P07",
+    "name": "Tea 250 g",
+    "price": 135
+  },
+  {
+    "_id": "P08",
+    "name": "Coffee 100 g",
+    "price": 295
+  },
+  {
+    "_id": "P09",
+    "name": "Bananas 6",
+    "price": 60
+  },
+  {
+    "_id": "P10",
+    "name": "Apples 1 kg",
+    "price": 180
+  },
+  {
+    "_id": "P11",
+    "name": "Potatoes 1 kg",
+    "price": 35
+  },
+  {
+    "_id": "P12",
+    "name": "Onions 1 kg",
+    "price": 42
+  },
+  {
+    "_id": "P13",
+    "name": "Chips 50 g",
+    "price": 20
+  },
+  {
+    "_id": "P14",
+    "name": "Oats 500 g",
+    "price": 110
+  },
+  {
+    "_id": "P15",
+    "name": "Soap 100 g",
+    "price": 48
+  },
+  {
+    "_id": "P16",
+    "name": "Dish liquid 500 ml",
+    "price": 120
+  }
+]

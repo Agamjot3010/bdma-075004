@@ -1,0 +1,170 @@
+{
+  "Q1": [
+    {
+      "_id": "O0502",
+      "storeId": "S4",
+      "amount": 2163
+    },
+    {
+      "_id": "O0227",
+      "storeId": "S2",
+      "amount": 2149
+    },
+    {
+      "_id": "O0073",
+      "storeId": "S3",
+      "amount": 2108
+    }
+  ],
+  "Q2": [
+    {
+      "_id": "Cancelled",
+      "orders": 68,
+      "basketINR": 40472
+    },
+    {
+      "_id": "Delivered",
+      "orders": 528,
+      "basketINR": 323128
+    }
+  ],
+  "Q3": [
+    {
+      "milkOrders": 67
+    }
+  ],
+  "Q4": [
+    {
+      "_id": "S2",
+      "orders": 137,
+      "valueINR": 84663,
+      "area": "Hauz Khas"
+    },
+    {
+      "_id": "S3",
+      "orders": 143,
+      "valueINR": 82613,
+      "area": "Dwarka"
+    },
+    {
+      "_id": "S1",
+      "orders": 129,
+      "valueINR": 79113,
+      "area": "Saket"
+    },
+    {
+      "_id": "S4",
+      "orders": 119,
+      "valueINR": 76739,
+      "area": "Rohini"
+    }
+  ],
+  "Q5": [
+    {
+      "_id": "P11",
+      "packs": 225,
+      "valueINR": 7875,
+      "product": "Potatoes 1 kg"
+    },
+    {
+      "_id": "P07",
+      "packs": 224,
+      "valueINR": 30240,
+      "product": "Tea 250 g"
+    },
+    {
+      "_id": "P03",
+      "packs": 223,
+      "valueINR": 11150,
+      "product": "Bread 400 g"
+    },
+    {
+      "_id": "P12",
+      "packs": 217,
+      "valueINR": 9114,
+      "product": "Onions 1 kg"
+    },
+    {
+      "_id": "P06",
+      "packs": 209,
+      "valueINR": 19646,
+      "product": "Rice 1 kg"
+    },
+    {
+      "_id": "P10",
+      "packs": 207,
+      "valueINR": 37260,
+      "product": "Apples 1 kg"
+    },
+    {
+      "_id": "P14",
+      "packs": 207,
+      "valueINR": 22770,
+      "product": "Oats 500 g"
+    },
+    {
+      "_id": "P05",
+      "packs": 206,
+      "valueINR": 50470,
+      "product": "Atta 5 kg"
+    },
+    {
+      "_id": "P09",
+      "packs": 204,
+      "valueINR": 12240,
+      "product": "Bananas 6"
+    },
+    {
+      "_id": "P16",
+      "packs": 201,
+      "valueINR": 24120,
+      "product": "Dish liquid 500 ml"
+    },
+    {
+      "_id": "P15",
+      "packs": 196,
+      "valueINR": 9408,
+      "product": "Soap 100 g"
+    },
+    {
+      "_id": "P01",
+      "packs": 195,
+      "valueINR": 6240,
+      "product": "Milk 500 ml"
+    },
+    {
+      "_id": "P04",
+      "packs": 195,
+      "valueINR": 14040,
+      "product": "Eggs pack of 6"
+    },
+    {
+      "_id": "P08",
+      "packs": 193,
+      "valueINR": 56935,
+      "product": "Coffee 100 g"
+    },
+    {
+      "_id": "P02",
+      "packs": 192,
+      "valueINR": 8640,
+      "product": "Curd 400 g"
+    },
+    {
+      "_id": "P13",
+      "packs": 149,
+      "valueINR": 2980,
+      "product": "Chips 50 g"
+    }
+  ],
+  "Q6": [
+    {
+      "_id": "Basic",
+      "orders": 417
+    },
+    {
+      "_id": "Plus",
+      "orders": 179
+    }
+  ]
+}

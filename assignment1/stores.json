@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "S1",
+    "area": "Saket"
+  },
+  {
+    "_id": "S2",
+    "area": "Hauz Khas"
+  },
+  {
+    "_id": "S3",
+    "area": "Dwarka"
+  },
+  {
+    "_id": "S4",
+    "area": "Rohini"
+  }
+]
