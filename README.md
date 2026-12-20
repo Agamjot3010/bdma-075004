@@ -14,4 +14,12 @@ This assignment uses MongoDB aggregation pipelines to analyse 260 appearances on
 
 [Report](assignment2/BDMA_075004_OTT_Report.pdf) · [Source and setup](assignment2/README.md) · [Queries](assignment2/queries.js) · [Results](assignment2/results.json)
 
+## [Group project — StayWise hotel booking analysis](StayWise/)
+
+The team analysed 119,390 bookings at two Portuguese hotels from July 2015 to August 2017. We recommend testing reminders for City Hotel bookings made through agencies at least 181 days in advance. Guests cancelled 10,681 of those 16,419 bookings (65.05%). A controlled trial would show whether reminders improve the outcome.
+
+[Complete project ZIP](StayWise/StayWise_Final_Deliverables.zip) · [Seven-page report](StayWise/StayWise_Project_Report.pdf) · [Slides](StayWise/StayWise_Updated.pdf) · [PowerPoint](StayWise/StayWise_Updated.pptx) · [Group dashboard](StayWise/PS7_Overview.pdf) · [Team and dashboards](StayWise/README.md) · [Verification](StayWise/reconciliation.csv)
+
+Extract the ZIP to access all 200 project files, including the original and cleaned datasets, MongoDB queries, saved results and setup instructions.
+
 **AI disclosure** — ChatGPT assisted with data preparation, MongoDB queries, verification and documentation.
