@@ -14,11 +14,11 @@ This assignment uses MongoDB aggregation pipelines to analyse 260 appearances on
 
 [Report](assignment2/BDMA_075004_OTT_Report.pdf) · [Source and setup](assignment2/README.md) · [Queries](assignment2/queries.js) · [Results](assignment2/results.json)
 
-## [Group project — StayWise hotel booking analysis](StayWise/)
+## [Group project — StayWise hotel booking analysis](Group%20Project%20Group-3/)
 
 The team analysed 119,390 bookings at two Portuguese hotels from July 2015 to August 2017. We recommend testing reminders for City Hotel bookings made through agencies at least 181 days in advance. Guests cancelled 10,681 of those 16,419 bookings (65.05%). A controlled trial would show whether reminders improve the outcome.
 
-[Complete project ZIP](StayWise/StayWise_Final_Deliverables.zip) · [Seven-page report](StayWise/StayWise_Project_Report.pdf) · [Slides](StayWise/StayWise_Updated.pdf) · [PowerPoint](StayWise/StayWise_Updated.pptx) · [Group dashboard](StayWise/PS7_Overview.pdf) · [Team and dashboards](StayWise/README.md) · [Verification](StayWise/reconciliation.csv)
+[Complete project ZIP](Group%20Project%20Group-3/StayWise_Final_Deliverables.zip) · [Seven-page report](Group%20Project%20Group-3/StayWise_Project_Report.pdf) · [Slides](Group%20Project%20Group-3/StayWise_Updated.pdf) · [Group 3 slides](Group%20Project%20Group-3/Group%203_%20HotelBookings_ppt.pdf) · [Group dashboard](Group%20Project%20Group-3/PS7_Overview.pdf) · [Team and dashboards](Group%20Project%20Group-3/README.md) · [Verification](Group%20Project%20Group-3/reconciliation.csv)
 
 Extract the ZIP to access all 200 project files, including the original and cleaned datasets, MongoDB queries, saved results and setup instructions.
 
